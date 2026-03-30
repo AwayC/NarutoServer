@@ -3,3 +3,11 @@
 //
 
 #include "server.h"
+
+namespace naruto
+{
+    void Server::run()
+    {
+        kcp_svr_.start();
+    }
+}

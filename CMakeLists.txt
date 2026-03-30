@@ -8,6 +8,18 @@ add_subdirectory(third-party/libuv)
 add_library(NarutoServer
     src/core/server.cpp
     src/core/server.h
+    src/core/kcp_server.cpp
+    src/core/kcp_server.h
+    src/core/ssmgr.cpp
+    src/core/ssmgr.h
+    src/core/session.cpp
+    src/core/session.h
+
+    src/game/room.cpp
+    src/game/room.h
+    src/game/stater.cpp
+    src/game/stater.h
+
 )
 
 target_include_directories(NarutoServer PUBLIC
